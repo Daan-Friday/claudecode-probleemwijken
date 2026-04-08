@@ -1,0 +1,7 @@
+{
+  "name": "probleemwijken",
+  "description": "Plays random Probleemwijken/Derkolk sounds and sends desktop notifications on Claude Code events",
+  "author": {
+    "name": "Daan-Friday"
+  }
+}

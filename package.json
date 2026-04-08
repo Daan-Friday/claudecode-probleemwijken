@@ -1,0 +1,43 @@
+{
+  "name": "claudecode-probleemwijken",
+  "version": "1.0.0",
+  "description": "Claude Code plugin that plays random Probleemwijken/Derkolk sounds and sends push notifications on events",
+  "author": "Daan-Friday",
+  "license": "MIT",
+  "type": "module",
+  "main": "hooks/handler.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daan-Friday/claudecode-probleemwijken.git"
+  },
+  "homepage": "https://github.com/Daan-Friday/claudecode-probleemwijken#readme",
+  "bugs": {
+    "url": "https://github.com/Daan-Friday/claudecode-probleemwijken/issues"
+  },
+  "files": [
+    ".claude-plugin",
+    "hooks",
+    "sounds"
+  ],
+  "scripts": {
+    "build": "bun build src/handler.ts --outdir hooks --target node",
+    "prepublishOnly": "bun run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "soundboard",
+    "random",
+    "sound",
+    "notifications",
+    "probleemwijken",
+    "derkolk",
+    "harrykoster",
+    "hooks"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}

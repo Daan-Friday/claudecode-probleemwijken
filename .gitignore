@@ -1,0 +1,4 @@
+node_modules/
+hooks/*.js
+hooks/*.d.ts
+bun.lock
