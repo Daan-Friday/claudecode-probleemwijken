@@ -20,8 +20,8 @@
     "sounds"
   ],
   "scripts": {
-    "build": "bun build src/handler.ts --outdir hooks --target node",
-    "prepublishOnly": "bun run build",
+    "build": "PATH=$HOME/.bun/bin:$PATH bun build src/handler.ts --outdir hooks --target node",
+    "prepublishOnly": "npm run build",
     "typecheck": "tsc --noEmit"
   },
   "keywords": [
